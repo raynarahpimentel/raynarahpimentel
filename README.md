@@ -1,7 +1,7 @@
  # Raynarah Pimentel Profile
 Olá! 👋 Sou a Hanna!
 
-Sou formada em **Engenharia de Produção**, tenho 22 anos e uma paixão em **tecnologia e inovação**. Minha formação me proporciona uma visão sistêmica e focada em otimização, que aplico na **análise de dados** para gerar insights e embasar decisões.
+Sou formada em **Engenharia de Produção**, tenho 23 anos e uma paixão em **tecnologia e inovação**. Minha formação me proporciona uma visão sistêmica e focada em otimização, que aplico na **análise de dados** para gerar insights e embasar decisões.
 
 Atualmente, estou imersa no estudo de **Python** e suas principais bibliotecas para análise e visualização de dados, como `Pandas`, `NumPy`, `Matplotlib` e `Seaborn`. Também estou explorando `SQL` para manipulação de bancos de dados e ferramentas de Business Intelligence.
 
