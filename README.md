@@ -24,11 +24,3 @@ Estou sempre em busca de novos desafios e **oportunidades de estágio** onde pos
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![PL](https://img.shields.io/badge/PL%2FSQL-FFFFFF?style=for-the-badge&logo=oracle&logoColor=FF0000&labelColor=FFFFFF&color=FF0000)
 
-## Git Status
-
-## Git Status
-![GitHub Stats](https://github-readme-stats.gitshine.com/api?username=raynarahpimentel&theme=transparent&bg_color=000&border_color=30A3DC&show_icons=true&icon_color=30A3DC&title_color=E94D5F&text_color=FFF)
-
-## Minhas contribuições
-
-[![Repo Card](https://github-readme-stats.gitshine.com/api/pin/?username=raynarahpimentel&repo=nlw-esports-explorer&bg_color=000&border_color=30A3DC&show_icons=true&icon_color=30A3DC&title_color=E94D5F&text_color=FFF)](https://github.com/raynarahpimentel/nlw-esports-explorer)
