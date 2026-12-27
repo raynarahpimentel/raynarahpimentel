@@ -26,7 +26,7 @@ Estou sempre em busca de novos desafios e **oportunidades de estágio** onde pos
 
 ## Git Status
 
-![GitHub Stats Card](https://ghstats.dev/api/card?raynarhpimentel=octocat)
+![GitHub Stats](https://ghstats.dev/api/card?username=raynarahpimentel)
 
 ## Minhas contribuições
 
