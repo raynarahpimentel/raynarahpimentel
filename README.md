@@ -26,8 +26,9 @@ Estou sempre em busca de novos desafios e **oportunidades de estágio** onde pos
 
 ## Git Status
 
-![GitHub Stats](https://ghstats.dev/api/card?username=raynarahpimentel)
+## Git Status
+![GitHub Stats](https://github-readme-stats.gitshine.com/api?username=raynarahpimentel&theme=transparent&bg_color=000&border_color=30A3DC&show_icons=true&icon_color=30A3DC&title_color=E94D5F&text_color=FFF)
 
 ## Minhas contribuições
 
-[![GitHubCard](https://githubcard.com/raynarahpimentel.svg)](https://githubcard.com/raynarahpimentel/card?utm_source=github&utm_medium=readme)
+[![Repo Card](https://github-readme-stats.gitshine.com/api/pin/?username=raynarahpimentel&repo=nlw-esports-explorer&bg_color=000&border_color=30A3DC&show_icons=true&icon_color=30A3DC&title_color=E94D5F&text_color=FFF)](https://github.com/raynarahpimentel/nlw-esports-explorer)
