@@ -25,7 +25,8 @@ Estou sempre em busca de novos desafios e **oportunidades de estágio** onde pos
 ![PL](https://img.shields.io/badge/PL%2FSQL-FFFFFF?style=for-the-badge&logo=oracle&logoColor=FF0000&labelColor=FFFFFF&color=FF0000)
 
 ## Git Status
-[![raynarahpimentel's GitHub Stats](https://www.githubstats.tech/api/card?username=raynarahpimentel&theme=catppuccin-mocha&size=small&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=1&show_issues=1&show_contributed=1&show_year=1&show_top_repo=1&show_profile=0&show_top_percent=0&contrib_stars=1)](https://www.githubstats.tech)
+
+![GitHub Stats Card](https://ghstats.dev/api/card?raynarhpimentel=octocat)
 
 ## Minhas contribuições
 
