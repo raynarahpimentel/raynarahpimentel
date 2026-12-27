@@ -25,8 +25,8 @@ Estou sempre em busca de novos desafios e **oportunidades de estágio** onde pos
 ![PL](https://img.shields.io/badge/PL%2FSQL-FFFFFF?style=for-the-badge&logo=oracle&logoColor=FF0000&labelColor=FFFFFF&color=FF0000)
 
 ## Git Status
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=raynarahpimentel&theme=transparent&bg_color=000&border_color=30A3DC&show_icons=true&icon_color=30A3DC&title_color=E94D5F&text_color=FFF)
+[![raynarahpimentel's GitHub Stats](https://www.githubstats.tech/api/card?username=raynarahpimentel&theme=catppuccin-mocha&size=default&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=1&show_issues=1&show_contributed=1&show_year=1&show_top_repo=1&show_profile=0&show_top_percent=0&contrib_stars=1)](https://www.githubstats.tech)
 
 ## Minhas contribuições
 
-[![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=raynarahpimentel&repo=nlw-esports-explorer&bg_color=000&border_color=30A3DC&show_icons=true&icon_color=30A3DC&title_color=E94D5F&text_color=FFF)](https://github.com/raynarahpimentel/nlw-esports-explorer)
+[![GitHubCard](https://githubcard.com/raynarahpimentel.svg)](https://githubcard.com/raynarahpimentel/card?utm_source=github&utm_medium=readme)
