@@ -13,8 +13,8 @@ Engenheira de Produção e Analista de PCP, apaixonada por tecnologia e inovaç�
 
 ## Sobre mim
 - Inglês B2
-- Aberta a oportunidades em Dados e BI
-- [LinkedIn](https://www.linkedin.com/in/raynarahpimentel/)
+- Aberta a oportunidades em Dados e BI.
+
  ## Conecte-se comigo
  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hanna-raynarah-pimentel-222b41210/)
  [![Instagram](https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/raynarah.pimentel/)
