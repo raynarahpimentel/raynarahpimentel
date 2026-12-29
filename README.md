@@ -1,17 +1,20 @@
  # Raynarah Pimentel Profile
 Olá! 👋 Sou a Hanna!
 
-Sou formada em **Engenharia de Produção**, tenho 23 anos e uma paixão em **tecnologia e inovação**. Minha formação me proporciona uma visão sistêmica e focada em otimização, que aplico na **análise de dados** para gerar insights e embasar decisões.
+Engenheira de Produção e Analista de PCP, apaixonada por tecnologia e inovação. Quero usar dados para resolver problemas de operações e Supply Chain.
 
-Atualmente, estou imersa no estudo de **Python** e suas principais bibliotecas para análise e visualização de dados, como `Pandas`, `NumPy`, `Matplotlib` e `Seaborn`. Também estou explorando `SQL` para manipulação de bancos de dados e ferramentas de Business Intelligence.
+## O que estou estudando
+- **Dados:** SQL e Power BI (básico, em evolução)
+- **Python:** Pandas, NumPy, Matplotlib e Seaborn
+- **Interesses:** análise exploratória, visualização, otimização de processos e IA
 
-Estou sempre em busca de novos desafios e **oportunidades de estágio** onde possa aplicar e expandir meus conhecimentos em ciência e análise de dados.
+## Projeto em desenvolvimento
+**Perdas e eficiência na injeção de EVA:** estudo com dados fictícios sobre refugo, paradas, setup e comparação entre turnos.
 
-## O que estou explorando:
-* **Linguagens:** Python, SQL
-* **Bibliotecas:** Pandas, NumPy, Matplotlib, Seaborn
-* **Áreas de Interesse:** Análise Exploratória de Dados (EDA), Visualização de Dados, Otimização de Processos, Machine Learning (iniciante)
-
+## Sobre mim
+- Inglês B2
+- Aberta a oportunidades em Dados e BI
+- [LinkedIn](https://www.linkedin.com/in/raynarahpimentel/)
  ## Conecte-se comigo
  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hanna-raynarah-pimentel-222b41210/)
  [![Instagram](https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/raynarah.pimentel/)
